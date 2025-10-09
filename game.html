@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heartdoku - Play</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body class="dark">
+<main class="wrap">
+<h1 id="gameTitle">💖 Heartdoku</h1>
+<div id="controlsTop" class="controlsTop">
+  <div id="heartPanel" class="heart-panel"></div>
+</div>
+<div id="boardWrap">
+  <div id="sudoku" class="sudoku"></div>
+</div>
+<div class="controls">
+  <button id="eraserBtn" onclick="toggleEraser()">Eraser 🧽</button>
+  <button id="checkBtn" onclick="checkMistakes()">Check Mistakes</button>
+  <button id="revealBtn" onclick="revealSolution()">Reveal Solution</button>
+  <button id="submitBtn" onclick="submitGame()">Submit ✅</button>
+  <button onclick="window.location.href='index.html'">Home</button>
+</div>
+<div id="message" class="message"></div>
+<div id="solutionArea" class="solutionArea"></div>
+</main>
+</body>
+</html>
